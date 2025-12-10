@@ -1,0 +1,7 @@
+models:
+  - name: "facebook/opt-125m"
+    max_model_len: 2048
+    dtype: "float16"
+  - name: "meta-llama/Llama-2-7b-hf"
+    max_model_len: 4096
+    dtype: "float16"

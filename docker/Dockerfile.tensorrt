@@ -1,0 +1,11 @@
+FROM nvcr.io/nvidia/pytorch:23.10-py3
+
+# Install TensorRT-LLM (simplified, might need build from source technically but using pip for scaffolding)
+# In reality, you often need to build TensorRT-LLM or use their specific docker image.
+# Using placeholder install for now.
+RUN pip install tensorrt_llm 
+
+WORKDIR /app
+COPY . .
+
+CMD ["/bin/bash"]

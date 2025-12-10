@@ -1,0 +1,9 @@
+scenarios:
+  - name: "static_batching"
+    batch_sizes: [1, 8, 32, 64]
+    input_len: 128
+    output_len: 128
+  
+  - name: "continuous_batching"
+    request_rates: [1.0, 5.0, 10.0, 20.0]
+    duration_seconds: 60

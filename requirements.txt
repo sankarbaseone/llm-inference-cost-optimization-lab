@@ -1,0 +1,13 @@
+torch>=2.0.0
+transformers>=4.30.0
+# vllm>=0.2.0
+pandas
+matplotlib
+jupyter
+# tensorrt_llm
+prometheus_client
+aiohttp
+accelerate>=0.20.0
+bitsandbytes>=0.40.0
+scipy
+flask

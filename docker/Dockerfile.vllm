@@ -1,0 +1,11 @@
+FROM nvcr.io/nvidia/pytorch:23.10-py3
+
+RUN pip install vllm
+
+WORKDIR /app
+COPY . .
+
+# Expose port for vLLM
+EXPOSE 8000
+
+ENTRYPOINT ["python3", "-m", "vllm.entrypoints.api_server"]
